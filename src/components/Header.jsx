@@ -19,7 +19,7 @@ function Header() {
         {/* Deliver To */}
         <div className="flex items-center border border-transparent hover:border-white p-2 rounded cursor-pointer mx-2 hidden md:flex">
           <div className="flex flex-col ml-1">
-            <span className="text-xs text-gray-300">Deliver to Akshat</span>
+            <span className="text-xs text-gray-300">Deliver to Shivam</span>
             <span className="font-bold text-sm leading-3">New Delhi 110001</span>
           </div>
         </div>
@@ -41,7 +41,7 @@ function Header() {
         <div className="flex items-center justify-evenly ml-auto sm:ml-0">
           
           <div className="flex flex-col border border-transparent hover:border-white p-2 rounded cursor-pointer mx-1 hidden sm:flex">
-            <span className="text-xs">Hello, Akshat</span>
+            <span className="text-xs">Hello, Shivam</span>
             <span className="font-bold text-sm leading-3">Account & Lists</span>
           </div>
 
